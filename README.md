@@ -124,7 +124,7 @@ After logging, remove the microSD card and copy the CSV file to your computer. T
 ### Requirements
 
 ```bash
-pip install pandas matplotlib
+pip install numpy pandas matplotlib
 ```
 
 ### Usage
