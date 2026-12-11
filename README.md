@@ -2,9 +2,9 @@
 
 An Arduino UNO based data logger that measures temperature and humidity, shows them live on an LCD, signals their levels with LEDs, and saves every reading to a microSD card. The recorded CSV file is then analyzed with Python (pandas + Matplotlib) to produce graphs and summary statistics.
 
-This project was built for the **Wameedh Project Exhibition**, under the supervision of **<!-- SUPERVISOR NAME -->**.
+This project was built for the **Wameedh Project Exhibition**, under the supervision of **Said El Fiad**.
 
-📊 **Presentation:** [View on Canva](https://canva.link/u5wzwrkp19mibcx)
+**Presentation:** [View on Canva](https://canva.link/u5wzwrkp19mibcx)
 
 ---
 
@@ -13,27 +13,6 @@ This project was built for the **Wameedh Project Exhibition**, under the supervi
 - Mehdi FERHAT (me)
 - AbdEssamed Tebbi
 - Ouelaa Mohamed Said
-
----
-
-## Table of Contents
-
-1. [Overview](#overview)
-2. [Functionalities](#functionalities)
-3. [Hardware](#hardware)
-4. [Circuit and Wiring](#circuit-and-wiring)
-5. [Powering the Project](#powering-the-project)
-6. [Code Structure and Flow of Execution](#code-structure-and-flow-of-execution)
-7. [Classification Criteria](#classification-criteria)
-8. [Part 2: Data Processing with Python](#part-2-data-processing-with-python)
-9. [Repository Files](#repository-files)
-10. [Results and Examples](#results-and-examples)
-11. [Project Pictures](#project-pictures)
-12. [Known Issue: HW-131 Power Module](#known-issue-hw-131-power-module)
-13. [Future Improvements](#future-improvements)
-14. [Acknowledgments](#acknowledgments)
-
----
 
 ## Overview
 
@@ -88,20 +67,12 @@ The Arduino reads the **DHT11** sensor every **2 seconds**, shows the values on 
 
 The circuit diagram and simulation:
 
-<!-- Insert the circuit diagram image here -->
-<!-- ![Circuit diagram](images/circuit_diagram.png) -->
+You can access the simulation with the circuit diagram on mokxi.com by uploading the <code>.json</code> file found in "/Simulation Files/"
 
 Notes:
 - The SD card module works at 3.3 V logic, so the Arduino's 5 V signal lines going to it pass through **voltage dividers** (3.3 kΩ + 1.7 kΩ).
 - Each LED has its own 220 Ω current-limiting resistor.
 - The LCD communicates over I2C (SDA / SCL).
-
-<!-- Add a pin mapping table here if you want, e.g.:
-| Component | Arduino Pin |
-|-----------|-------------|
-| DHT11 data | |
-| ... | |
--->
 
 ---
 
@@ -109,7 +80,7 @@ Notes:
 
 The system is powered by a **Hoco J100 power bank** (10000 mAh, 5 V, 2.1 A max), which makes it fully portable for logging away from a computer. The Arduino distributes power to the SD card module, the DHT11 sensor and the LCD.
 
-See also the [known issue with the HW-131 module](#known-issue-hw-131-power-module).
+See also the [known issue with the HW-131 module].
 
 ---
 
@@ -207,19 +178,15 @@ A sample run of about 10 minutes, with the sensor exposed to a heat source and t
 | **Temperature (°C)** | 18.6 | 28.4 | 52.7 |
 | **Humidity (%)** | 9 | 43 | 80 |
 
-<!-- Insert example outputs here -->
-<!-- ![Temperature over time](temperature.png) -->
-<!-- ![Humidity over time](humidity.png) -->
-<!-- ![Summary](summary.png) -->
-
-<!-- Add a snippet of the CSV file here -->
+![Temperature over time](temperature.png)
+![Humidity over time](humidity.png)
+![Summary](summary.png)
 
 ---
 
 ## Project Pictures
 
-<!-- Insert pictures of the final project here -->
-<!-- ![Final project](images/final_project_1.jpg) -->
+![Final project](images/final_project_1.jpg)
 
 ---
 
@@ -242,9 +209,6 @@ We solved this by dropping the HW-131 and powering the board with a **power bank
 - **Threshold configuration:** make the classification thresholds adjustable with buttons or through the serial interface.
 
 ---
-
-## Acknowledgments
-
 - Thanks to Amine for the 16 GB SD card.
 - Supervised by **<!-- SUPERVISOR NAME -->**.
 - Built for the **Wameedh Project Exhibition**.
