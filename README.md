@@ -133,7 +133,7 @@ pip install numpy pandas matplotlib
 python analyze_data.py
 ```
 
-Outputs: `temperature.png`, `humidity.png`, `summary.png`.
+Outputs: `temperature.png`, `humidity.png`, `summary.png`. and as I said in the .py script, the names of the .csv file and the columns should match.
 
 ---
 
