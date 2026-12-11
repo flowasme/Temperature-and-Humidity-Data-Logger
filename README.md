@@ -177,8 +177,9 @@ We solved this by dropping the HW-131 and powering the board with a **power bank
 - **Threshold configuration:** make the classification thresholds adjustable with buttons or through the serial interface.
 
 ---
-- Thanks to Amine for the 16 GB SD card.
-- Supervised by **<!-- SUPERVISOR NAME -->**.
-- Built for the **Wameedh Project Exhibition**.
 
-<!-- Add license information here if needed -->
+## Appreciation and Acknowledgment
+
+- Thanks to Amine for the 16 GB SD card, and to our supervisor for the guidance and the powerbank (and patience).
+- Supervised by **Said El Fiad**.
+- Built for the **Wameedh Project Exhibition**.
