@@ -153,15 +153,15 @@ A sample run of about 10 minutes, with the sensor exposed to a heat source and t
 | **Temperature (°C)** | 18.6 | 28.4 | 52.7 |
 | **Humidity (%)** | 9 | 43 | 80 |
 
-![Temperature over time]("./Python Scripts and Example Outputs/temperature.png")
-![Humidity over time]("./Python Scripts and Example Outputs/humidity.png")
-![Summary]("./Python Scripts and Example Outputs/summary.png")
+![Temperature](Python%20Script%20and%20Example%20Outputs/temperature.png)
+![Humidity](Python%20Script%20and%20Example%20Outputs/humidity.png)
+![Summary](Python%20Script%20and%20Example%20Outputs/summary.png)
 
 ---
 
 ## Project Pictures
 
-![Final project](images/final_project_1.jpg)
+![Final project](Images/Final%20Project.jpg)
 
 ---
 
