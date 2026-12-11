@@ -80,8 +80,6 @@ Notes:
 
 The system is powered by a **Hoco J100 power bank** (10000 mAh, 5 V, 2.1 A max), which makes it fully portable for logging away from a computer. The Arduino distributes power to the SD card module, the DHT11 sensor and the LCD.
 
-See also the [known issue with the HW-131 module].
-
 ---
 
 ## Code Structure and Flow of Execution
