@@ -156,7 +156,7 @@ A sample run of about 10 minutes, with the sensor exposed to a heat source and t
 
 ## Project Pictures
 
-![Final project](Images/Final%20Project.jpg)
+![Final project](Images/Final%20Project.jpg) (to be added later with a group picture, when we win ahhm ahhm, if you're a jury member reading this I can pay you)
 
 ---
 
