@@ -144,29 +144,6 @@ Outputs: `temperature.png`, `humidity.png`, `summary.png`.
 
 ---
 
-## Repository Files
-
-<!-- Describe each file here. Suggested structure: -->
-
-```
-Temperature-and-Humidity-Data-Logger/
-├── <!-- arduino sketch folder / .ino file -->
-├── analyze_data.py
-├── DHT11.CSV
-├── temperature.png
-├── humidity.png
-├── summary.png
-├── images/
-└── README.md
-```
-
-| File | Description |
-|------|-------------|
-| | |
-| | |
-
----
-
 ## Results and Examples
 
 A sample run of about 10 minutes, with the sensor exposed to a heat source and then left to cool:
@@ -176,9 +153,9 @@ A sample run of about 10 minutes, with the sensor exposed to a heat source and t
 | **Temperature (°C)** | 18.6 | 28.4 | 52.7 |
 | **Humidity (%)** | 9 | 43 | 80 |
 
-![Temperature over time](temperature.png)
-![Humidity over time](humidity.png)
-![Summary](summary.png)
+![Temperature over time]("./Python Scripts and Example Outputs/temperature.png")
+![Humidity over time]("./Python Scripts and Example Outputs/humidity.png")
+![Summary]("./Python Scripts and Example Outputs/summary.png")
 
 ---
 
