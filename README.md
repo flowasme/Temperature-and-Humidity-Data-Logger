@@ -86,13 +86,6 @@ The system is powered by a **Hoco J100 power bank** (10000 mAh, 5 V, 2.1 A max),
 
 The Arduino program follows a simple loop:
 
-```
-setup()  ->  Read DHT sensor  ->  Classify values  ->  Display (LCD + LEDs)
-   ^                                                          |
-   |                                                          v
-Delay 2 s  <-  Log data to SD card  <-  Alert if conditions hold
-```
-
 1. **`setup()`**: assigns pins and initializes the LCD, the sensor and the SD card.
 2. **Read** temperature and humidity from the DHT11.
 3. **Classify** the values (see the criteria below).
