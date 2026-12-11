@@ -23,7 +23,7 @@ The project is split into two parts:
 | **Part 1** | Arduino / circuit | Gathers the raw data: reads the sensor, displays it, signals it, logs it |
 | **Part 2** | Computer | Processes the data: cleans, analyzes and plots the CSV file |
 
-The Arduino reads the **DHT11** sensor every **2 seconds**, shows the values on a **16x2 I2C LCD**, signals their levels with **LEDs** (and a buzzer alert), and saves them to a **microSD card**. Once logging is done, the CSV file is copied manually from the card to a computer, where Python turns the raw data into graphs and statistics. Transferring by SD card was chosen on purpose, since Wi-Fi transfer would add unnecessary complexity.
+The Arduino reads the **DHT11** sensor every **2 seconds**, shows the values on a **16x2 I2C LCD**, signals their levels with **LEDs** (and a buzzer alert), and saves them to a **microSD card**. Once logging is done, the CSV file is copied manually from the card to a computer, where Python turns the raw data into graphs and statistics. Transferring by SD card was chosen on purpose, since Wi-Fi transfer would add unnecessary complexity (actually it's because we were short on time and the serial communication wouldn't work, so it's better to think that way when we have an ESP32).
 
 ---
 
@@ -172,7 +172,7 @@ We solved this by dropping the HW-131 and powering the board with a **power bank
 
 - **Automatic cooling fan:** add a fan driven through a transistor/MOSFET or relay module that turns on when the temperature reaches the "hot" threshold and turns off when it drops back, ideally with hysteresis (e.g. on at 28 °C, off at 26 °C) to avoid rapid switching. PWM could also vary the fan speed with temperature.
 - **Wireless transfer:** send data through an ESP8266 / ESP32 so it can be viewed remotely without removing the SD card. (this was the idea of one of the mentors, also to link the Arduino IDE's Serial Monitor to a live Python Terminal for live feeding)
-- **Enclosure and PCB:** replace the breadboard with a soldered board and a proper case for a more robust, permanent installation. (The idea of Bali Alaa for a well presented and less-messy setup/wiring)
+- **Enclosure and PCB:** replace the breadboard with a soldered board and a proper case for a more robust, permanent installation. (The idea of Bali Alaa for a well presented and less-messy setup/wiring, again time was our main issue)
 - **Threshold configuration:** make the classification thresholds adjustable with buttons or through the serial interface.
 
 ---
