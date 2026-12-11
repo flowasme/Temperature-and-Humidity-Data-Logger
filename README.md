@@ -1,6 +1,6 @@
 # Temperature and Humidity Data Logger
 
-An Arduino UNO based data logger that measures temperature and humidity, shows them live on an LCD, signals their levels with LEDs, and saves every reading to a microSD card. The recorded CSV file is then analyzed with Python (pandas + Matplotlib) to produce graphs and summary statistics.
+An Arduino UNO based data logger that measures temperature and humidity, shows them live on an LCD, signals their levels with LEDs, and saves every reading to a microSD card. The recorded CSV file is then analyzed with Python (NumPy + pandas + Matplotlib) to produce graphs and summary statistics.
 
 This project was built for the **Wameedh Project Exhibition**, under the supervision of **Said El Fiad**.
 
