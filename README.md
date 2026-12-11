@@ -121,6 +121,8 @@ After logging, remove the microSD card and copy the CSV file to your computer. T
 3. Plots temperature and humidity over time with **Matplotlib**
 4. Produces a summary chart (min / average / max)
 
+I should refer that if you remove the SD Card after the Arduino starts working (aka setup), no warning will appear on the screen that the SD Card is removed.
+
 ### Requirements
 
 ```bash
@@ -160,7 +162,7 @@ A sample run of about 10 minutes, with the sensor exposed to a heat source and t
 
 ## Known Issue: HW-131 Power Module
 
-During development we first powered the project through an **HW-131 breadboard power supply module**. It caused problems with the **serial communication** with the Arduino, especially on the **RX line**, which made uploading code and serial monitoring unreliable.
+During development we first powered the project through an **HW-131 breadboard power supply module**. It caused problems with the **serial communication** with the Arduino, especially on the **RX line**, which made uploading code and serial monitoring unreliable. (we basically put the Arduino in a long term coma yaaay, but now it's fixed)
 
 We solved this by dropping the HW-131 and powering the board with a **power bank** instead. If you use an HW-131 or a similar breadboard power module and run into similar serial issues, try powering the Arduino separately (USB or power bank) and making sure all grounds are shared.
 
@@ -169,11 +171,8 @@ We solved this by dropping the HW-131 and powering the board with a **power bank
 ## Future Improvements
 
 - **Automatic cooling fan:** add a fan driven through a transistor/MOSFET or relay module that turns on when the temperature reaches the "hot" threshold and turns off when it drops back, ideally with hysteresis (e.g. on at 28 °C, off at 26 °C) to avoid rapid switching. PWM could also vary the fan speed with temperature.
-- **Humidity stabilizer:** add an ultrasonic mist maker (a vibrating piezo disc that breaks water droplets into a fine mist) that starts when humidity falls to the "low" class, so the droplets evaporate into the air and raise the humidity, and stops once it returns to the medium range.
-- **Real-time clock (RTC):** add a DS3231 module so each record carries a real date and time instead of relying on time since startup.
-- **More accurate sensor:** replace the DHT11 (about ±2 °C, ±5 % RH) with a DHT22 or SHT31 for better precision and resolution.
-- **Wireless transfer:** send data through an ESP8266 / ESP32 so it can be viewed remotely without removing the SD card.
-- **Enclosure and PCB:** replace the breadboard with a soldered board and a proper case for a more robust, permanent installation.
+- **Wireless transfer:** send data through an ESP8266 / ESP32 so it can be viewed remotely without removing the SD card. (this was the idea of one of the mentors, also to link the Arduino IDE's Serial Monitor to a live Python Terminal for live feeding)
+- **Enclosure and PCB:** replace the breadboard with a soldered board and a proper case for a more robust, permanent installation. (The idea of Bali Alaa for a well presented and less-messy setup/wiring)
 - **Threshold configuration:** make the classification thresholds adjustable with buttons or through the serial interface.
 
 ---
