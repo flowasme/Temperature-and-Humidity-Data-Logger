@@ -143,6 +143,8 @@ Outputs: `temperature.png`, `humidity.png`, `summary.png`. and as I said in the 
 
 A sample run of about 10 minutes, with the sensor exposed to a heat source and then left to cool:
 
+Please note that the <code>.csv</code> file attached only includes three columns: time, temperature, humidity. That's because I recorded these actual values before I had the idea to add classes and alerts, the graphs do not rely on these so the output images remain the same.
+
 | | Min | Average | Max |
 |---|-----|---------|-----|
 | **Temperature (°C)** | 18.6 | 28.4 | 52.7 |
