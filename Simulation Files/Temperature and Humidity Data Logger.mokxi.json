@@ -1,0 +1,1110 @@
+{
+  "version": 1,
+  "name": "Temperature and Humidity Data Logger",
+  "parts": [
+    {
+      "id": "uno1",
+      "type": "uno",
+      "props": {},
+      "x": 1160,
+      "y": -180,
+      "rot": 0,
+      "label": ".   Arduino UNO DevBoard   ."
+    },
+    {
+      "id": "dht1",
+      "type": "dht",
+      "props": {
+        "model": "dht11",
+        "temperature": 22,
+        "humidity": 50,
+        "pullup": true,
+        "pullup_ohms": 5100
+      },
+      "x": 1680,
+      "y": -760,
+      "rot": 0,
+      "label": ".   DHT11 Sensor    ."
+    },
+    {
+      "id": "lcd1602i2c1",
+      "type": "lcd1602i2c",
+      "props": {
+        "address": 39,
+        "contrast": 0.75
+      },
+      "x": 600,
+      "y": -120,
+      "rot": 0,
+      "label": ".   16×2 LiquidCrystal LCD Screen   ."
+    },
+    {
+      "id": "microsd1",
+      "type": "microsd",
+      "props": {
+        "files": "",
+        "inserted": true
+      },
+      "x": 1120,
+      "y": -860,
+      "rot": 0,
+      "label": ".   SD Card Module | 16MB SD Card   ."
+    },
+    {
+      "id": "r1",
+      "type": "resistor",
+      "props": {
+        "value": 3300,
+        "power": "1/4 W"
+      },
+      "x": 960,
+      "y": -540,
+      "rot": 0,
+      "label": "3.3KΩ"
+    },
+    {
+      "id": "r2",
+      "type": "resistor",
+      "props": {
+        "value": 1700,
+        "power": "1/4 W"
+      },
+      "x": 1080,
+      "y": -340,
+      "rot": 0,
+      "label": "1.7KΩ"
+    },
+    {
+      "id": "r3",
+      "type": "resistor",
+      "props": {
+        "value": 1700,
+        "power": "1/4 W"
+      },
+      "x": 1080,
+      "y": -540,
+      "rot": 0,
+      "label": "1.7KΩ"
+    },
+    {
+      "id": "r4",
+      "type": "resistor",
+      "props": {
+        "value": 3300,
+        "power": "1/4 W"
+      },
+      "x": 960,
+      "y": -340,
+      "rot": 0,
+      "label": "3.3KΩ"
+    },
+    {
+      "id": "r5",
+      "type": "resistor",
+      "props": {
+        "value": 3300,
+        "power": "1/4 W"
+      },
+      "x": 960,
+      "y": -440,
+      "rot": 0,
+      "label": "3.3KΩ"
+    },
+    {
+      "id": "r6",
+      "type": "resistor",
+      "props": {
+        "value": 1700,
+        "power": "1/4 W"
+      },
+      "x": 1080,
+      "y": -440,
+      "rot": 0,
+      "label": "1.7KΩ"
+    },
+    {
+      "id": "r8",
+      "type": "resistor",
+      "props": {
+        "value": 220,
+        "power": "1/4 W"
+      },
+      "x": 2100,
+      "y": -560,
+      "rot": 0,
+      "label": "220Ω"
+    },
+    {
+      "id": "r9",
+      "type": "resistor",
+      "props": {
+        "value": 220,
+        "power": "1/4 W"
+      },
+      "x": 2100,
+      "y": -660,
+      "rot": 0,
+      "label": "220Ω"
+    },
+    {
+      "id": "r10",
+      "type": "resistor",
+      "props": {
+        "value": 220,
+        "power": "1/4 W"
+      },
+      "x": 2100,
+      "y": -480,
+      "rot": 0
+    },
+    {
+      "id": "r11",
+      "type": "resistor",
+      "props": {
+        "value": 220,
+        "power": "1/4 W"
+      },
+      "x": 1940,
+      "y": -560,
+      "rot": 0,
+      "label": "220Ω"
+    },
+    {
+      "id": "r12",
+      "type": "resistor",
+      "props": {
+        "value": 220,
+        "power": "1/4 W"
+      },
+      "x": 1920,
+      "y": -660,
+      "rot": 0,
+      "label": "220Ω"
+    },
+    {
+      "id": "r13",
+      "type": "resistor",
+      "props": {
+        "value": 220,
+        "power": "1/4 W"
+      },
+      "x": 1920,
+      "y": -760,
+      "rot": 0,
+      "label": "220Ω"
+    },
+    {
+      "id": "led1",
+      "type": "led",
+      "props": {
+        "color": "blue"
+      },
+      "x": 2660,
+      "y": -540,
+      "rot": 0,
+      "label": "Low"
+    },
+    {
+      "id": "led2",
+      "type": "led",
+      "props": {
+        "color": "blue"
+      },
+      "x": 2760,
+      "y": -540,
+      "rot": 0,
+      "label": "Medium"
+    },
+    {
+      "id": "led3",
+      "type": "led",
+      "props": {
+        "color": "blue"
+      },
+      "x": 2860,
+      "y": -540,
+      "rot": 0,
+      "label": "High"
+    },
+    {
+      "id": "led4",
+      "type": "led",
+      "props": {
+        "color": "yellow"
+      },
+      "x": 2360,
+      "y": -1040,
+      "rot": 0,
+      "label": "Warm"
+    },
+    {
+      "id": "led5",
+      "type": "led",
+      "props": {
+        "color": "blue"
+      },
+      "x": 2260,
+      "y": -1040,
+      "rot": 0,
+      "label": "Cold"
+    },
+    {
+      "id": "led7",
+      "type": "led",
+      "props": {
+        "color": "red"
+      },
+      "x": 2460,
+      "y": -1040,
+      "rot": 0,
+      "label": "Hot"
+    },
+    {
+      "id": "buzzer1",
+      "type": "buzzer",
+      "props": {},
+      "x": 1900,
+      "y": -400,
+      "rot": 0,
+      "label": "Buzzer"
+    }
+  ],
+  "wires": [
+    {
+      "id": "w1",
+      "from": "dht1:GND",
+      "to": "uno1:GND",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 1780,
+          "y": -560
+        },
+        {
+          "x": 1320,
+          "y": -560
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "from": "microsd1:GND",
+      "to": "uno1:GND",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 1140,
+          "y": -660
+        },
+        {
+          "x": 1320,
+          "y": -660
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "from": "lcd1602i2c1:GND",
+      "to": "uno1:GND",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 760,
+          "y": -200
+        },
+        {
+          "x": 1320,
+          "y": -200
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "from": "lcd1602i2c1:VCC",
+      "to": "uno1:5V",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 780,
+          "y": -180
+        },
+        {
+          "x": 1120,
+          "y": -180
+        },
+        {
+          "x": 1120,
+          "y": 280
+        },
+        {
+          "x": 1320,
+          "y": 280
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "from": "dht1:VCC",
+      "to": "uno1:5V",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 1740,
+          "y": -200
+        },
+        {
+          "x": 1740,
+          "y": -200
+        },
+        {
+          "x": 1740,
+          "y": 280
+        },
+        {
+          "x": 1320,
+          "y": 280
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "from": "microsd1:VCC",
+      "to": "uno1:3V3",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 1160,
+          "y": -640
+        },
+        {
+          "x": 860,
+          "y": -640
+        },
+        {
+          "x": 860,
+          "y": -220
+        },
+        {
+          "x": 1140,
+          "y": -220
+        },
+        {
+          "x": 1140,
+          "y": 300
+        },
+        {
+          "x": 1300,
+          "y": 300
+        }
+      ]
+    },
+    {
+      "id": "w7",
+      "from": "dht1:DATA",
+      "to": "uno1:2",
+      "color": "#d94f9c",
+      "bends": [
+        {
+          "x": 1760,
+          "y": -520
+        },
+        {
+          "x": 1580,
+          "y": -520
+        }
+      ]
+    },
+    {
+      "id": "w8",
+      "from": "microsd1:MISO",
+      "to": "uno1:12",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": 1180,
+          "y": -640
+        },
+        {
+          "x": 1360,
+          "y": -640
+        }
+      ]
+    },
+    {
+      "id": "w9",
+      "from": "r1:1",
+      "to": "r5:1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 900,
+          "y": -520
+        },
+        {
+          "x": 900,
+          "y": -420
+        }
+      ]
+    },
+    {
+      "id": "w10",
+      "from": "r4:1",
+      "to": "r5:1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 900,
+          "y": -320
+        },
+        {
+          "x": 900,
+          "y": -420
+        }
+      ]
+    },
+    {
+      "id": "w11",
+      "from": "r4:1",
+      "to": "uno1:GND",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 900,
+          "y": -320
+        },
+        {
+          "x": 900,
+          "y": -260
+        },
+        {
+          "x": 1320,
+          "y": -260
+        }
+      ]
+    },
+    {
+      "id": "w12",
+      "from": "r1:2",
+      "to": "r3:1",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 1060,
+          "y": -520
+        }
+      ]
+    },
+    {
+      "id": "w13",
+      "from": "r5:2",
+      "to": "r6:1",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 1060,
+          "y": -420
+        }
+      ]
+    },
+    {
+      "id": "w14",
+      "from": "r4:2",
+      "to": "r2:1",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 1060,
+          "y": -320
+        }
+      ]
+    },
+    {
+      "id": "w15",
+      "from": "r3:2",
+      "to": "uno1:10",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 1400,
+          "y": -520
+        }
+      ]
+    },
+    {
+      "id": "w16",
+      "from": "microsd1:CS",
+      "to": "r3:1",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 1240,
+          "y": -500
+        },
+        {
+          "x": 1080,
+          "y": -500
+        }
+      ]
+    },
+    {
+      "id": "w17",
+      "from": "r6:2",
+      "to": "uno1:11",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 1380,
+          "y": -420
+        }
+      ]
+    },
+    {
+      "id": "w18",
+      "from": "microsd1:MOSI",
+      "to": "r6:1",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 1200,
+          "y": -400
+        },
+        {
+          "x": 1080,
+          "y": -400
+        }
+      ]
+    },
+    {
+      "id": "w19",
+      "from": "microsd1:SCK",
+      "to": "r2:1",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 1220,
+          "y": -300
+        },
+        {
+          "x": 1080,
+          "y": -300
+        }
+      ]
+    },
+    {
+      "id": "w20",
+      "from": "r2:2",
+      "to": "uno1:13",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 1340,
+          "y": -320
+        }
+      ]
+    },
+    {
+      "id": "w21",
+      "from": "lcd1602i2c1:SCL",
+      "to": "uno1:A5",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 820,
+          "y": -160
+        },
+        {
+          "x": 1100,
+          "y": -160
+        },
+        {
+          "x": 1100,
+          "y": 320
+        },
+        {
+          "x": 1520,
+          "y": 320
+        }
+      ]
+    },
+    {
+      "id": "w22",
+      "from": "lcd1602i2c1:SDA",
+      "to": "uno1:A4",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": 800,
+          "y": -140
+        },
+        {
+          "x": 1080,
+          "y": -140
+        },
+        {
+          "x": 1080,
+          "y": 340
+        },
+        {
+          "x": 1500,
+          "y": 340
+        }
+      ]
+    },
+    {
+      "id": "w23",
+      "from": "r13:1",
+      "to": "r12:1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 1900,
+          "y": -740
+        },
+        {
+          "x": 1900,
+          "y": -640
+        }
+      ]
+    },
+    {
+      "id": "w24",
+      "from": "uno1:GND",
+      "to": "r12:1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 1320,
+          "y": -460
+        },
+        {
+          "x": 1860,
+          "y": -460
+        },
+        {
+          "x": 1860,
+          "y": -640
+        }
+      ]
+    },
+    {
+      "id": "w25",
+      "from": "uno1:GND",
+      "to": "r9:1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 1320,
+          "y": -260
+        },
+        {
+          "x": 2080,
+          "y": -260
+        },
+        {
+          "x": 2080,
+          "y": -640
+        }
+      ]
+    },
+    {
+      "id": "w26",
+      "from": "r8:1",
+      "to": "r9:1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2080,
+          "y": -540
+        },
+        {
+          "x": 2080,
+          "y": -640
+        }
+      ]
+    },
+    {
+      "id": "w34",
+      "from": "led5:A",
+      "to": "uno1:3",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 2280,
+          "y": -600
+        },
+        {
+          "x": 2320,
+          "y": -600
+        },
+        {
+          "x": 2320,
+          "y": -180
+        },
+        {
+          "x": 1560,
+          "y": -180
+        }
+      ]
+    },
+    {
+      "id": "w35",
+      "from": "led4:A",
+      "to": "uno1:4",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 2380,
+          "y": -620
+        },
+        {
+          "x": 2240,
+          "y": -620
+        },
+        {
+          "x": 2240,
+          "y": -240
+        },
+        {
+          "x": 1540,
+          "y": -240
+        }
+      ]
+    },
+    {
+      "id": "w36",
+      "from": "led7:A",
+      "to": "uno1:5",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2480,
+          "y": -560
+        },
+        {
+          "x": 2280,
+          "y": -560
+        },
+        {
+          "x": 2280,
+          "y": -220
+        },
+        {
+          "x": 1520,
+          "y": -220
+        }
+      ]
+    },
+    {
+      "id": "w37",
+      "from": "led5:C",
+      "to": "r10:2",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 2300,
+          "y": -680
+        },
+        {
+          "x": 2260,
+          "y": -680
+        },
+        {
+          "x": 2260,
+          "y": -460
+        }
+      ]
+    },
+    {
+      "id": "w38",
+      "from": "led4:C",
+      "to": "r9:2",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 2400,
+          "y": -640
+        }
+      ]
+    },
+    {
+      "id": "w39",
+      "from": "led7:C",
+      "to": "r8:2",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2500,
+          "y": -540
+        }
+      ]
+    },
+    {
+      "id": "w40",
+      "from": "led1:A",
+      "to": "uno1:6",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 2680,
+          "y": -360
+        },
+        {
+          "x": 2560,
+          "y": -360
+        },
+        {
+          "x": 2560,
+          "y": -840
+        },
+        {
+          "x": 1460,
+          "y": -840
+        },
+        {
+          "x": 1460,
+          "y": -280
+        },
+        {
+          "x": 1500,
+          "y": -280
+        }
+      ]
+    },
+    {
+      "id": "w41",
+      "from": "led2:A",
+      "to": "uno1:7",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 2780,
+          "y": -380
+        },
+        {
+          "x": 2580,
+          "y": -380
+        },
+        {
+          "x": 2580,
+          "y": -880
+        },
+        {
+          "x": 1480,
+          "y": -880
+        }
+      ]
+    },
+    {
+      "id": "w42",
+      "from": "led3:A",
+      "to": "uno1:8",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 2880,
+          "y": -340
+        },
+        {
+          "x": 2600,
+          "y": -340
+        },
+        {
+          "x": 2600,
+          "y": -860
+        },
+        {
+          "x": 1440,
+          "y": -860
+        }
+      ]
+    },
+    {
+      "id": "w43",
+      "from": "led1:C",
+      "to": "r11:2",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 2700,
+          "y": -320
+        },
+        {
+          "x": 2220,
+          "y": -320
+        },
+        {
+          "x": 2220,
+          "y": -500
+        },
+        {
+          "x": 2040,
+          "y": -500
+        },
+        {
+          "x": 2040,
+          "y": -540
+        }
+      ]
+    },
+    {
+      "id": "w44",
+      "from": "led2:C",
+      "to": "r12:2",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 2800,
+          "y": -420
+        },
+        {
+          "x": 2520,
+          "y": -420
+        },
+        {
+          "x": 2520,
+          "y": -900
+        },
+        {
+          "x": 2040,
+          "y": -900
+        },
+        {
+          "x": 2040,
+          "y": -640
+        }
+      ]
+    },
+    {
+      "id": "w45",
+      "from": "led3:C",
+      "to": "r13:2",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 2900,
+          "y": -400
+        },
+        {
+          "x": 2540,
+          "y": -400
+        },
+        {
+          "x": 2540,
+          "y": -820
+        },
+        {
+          "x": 2020,
+          "y": -820
+        },
+        {
+          "x": 2020,
+          "y": -740
+        }
+      ]
+    },
+    {
+      "id": "w27",
+      "from": "r11:1",
+      "to": "r12:1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 1900,
+          "y": -540
+        },
+        {
+          "x": 1900,
+          "y": -640
+        }
+      ]
+    },
+    {
+      "id": "w28",
+      "from": "buzzer1:1",
+      "to": "uno1:9",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 1920,
+          "y": -300
+        },
+        {
+          "x": 1420,
+          "y": -300
+        }
+      ]
+    },
+    {
+      "id": "w29",
+      "from": "buzzer1:2",
+      "to": "uno1:GND",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 1940,
+          "y": -260
+        },
+        {
+          "x": 1320,
+          "y": -260
+        }
+      ]
+    },
+    {
+      "id": "w30",
+      "from": "r10:1",
+      "to": "r8:1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2080,
+          "y": -460
+        },
+        {
+          "x": 2080,
+          "y": -540
+        }
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "f1",
+      "x": 2620,
+      "y": -600,
+      "w": 340,
+      "h": 160,
+      "label": "Humidity"
+    },
+    {
+      "id": "f2",
+      "x": 2220,
+      "y": -1100,
+      "w": 340,
+      "h": 160,
+      "label": "Temperature"
+    },
+    {
+      "id": "f3",
+      "x": 940,
+      "y": -600,
+      "w": 240,
+      "h": 320,
+      "label": "Voltage Divider Resistors"
+    }
+  ],
+  "projects": {
+    "*": {
+      "files": {
+        "sketch.ino": "// Mokxi.\n// This circuit has no board, so Run simulates the parts only.\n// Add a board and pick a program in its Firmware panel: the editor then shows\n// that program's source, and Run builds what you type here for that board.\n\nvoid setup() {\n  pinMode(13, OUTPUT);\n  Serial.begin(115200);\n}\n\nvoid loop() {\n  digitalWrite(13, HIGH);\n  delay(500);\n  digitalWrite(13, LOW);\n  delay(500);\n}\n"
+      },
+      "main": "sketch.ino"
+    },
+    "uno1": {
+      "files": {
+        "sketch.ino": "// Temperature and humidity data logger\n\n#include <Wire.h>\n#include <SPI.h>\n#include <SD.h>\n#include <DHT.h>\n#include <LiquidCrystal_I2C.h>\n\n// pins\nconst int sensorPin = 2;\nconst int coldLed = 3;     // blue\nconst int warmLed = 4;     // yellow\nconst int hotLed = 5;      // red\nconst int lowLed = 6;      // blue, humidity low\nconst int middleLed = 7;   // blue, humidity middle\nconst int highLed = 8;     // blue, humidity high\nconst int buzzer = 9;      // buzzer pin for alerts\nconst int chipSelect = 10; // for the sd card\n\n// temperature limits or thresholds (Celsius)\nconst float veryColdLimit = 10;\nconst float coldLimit = 18;\nconst float hotLimit = 28;\nconst float veryHotLimit = 35;\n\n// humidity limits (%)\nconst float veryLowLimit = 20;\nconst float lowLimit = 30;\nconst float highLimit = 60;\nconst float veryHighLimit = 80;\n\nDHT sensor(sensorPin, DHT11); // creating DHT11 and LCD Screen objects, in case we want to monitor two rooms temperature and humidity, we just add another object with a diff name\nLiquidCrystal_I2C screen(0x27, 16, 2);\n\nfloat temperature;\nfloat humidity;\nint counter = 0;\n\nvoid setup()\n{\n  Serial.begin(9600);\n\n  pinMode(coldLed, OUTPUT);\n  pinMode(warmLed, OUTPUT);\n  pinMode(hotLed, OUTPUT);\n  pinMode(lowLed, OUTPUT);\n  pinMode(middleLed, OUTPUT);\n  pinMode(highLed, OUTPUT);\n  pinMode(buzzer, OUTPUT);\n\n  // check if the screen is there\n  Wire.begin();\n  Wire.beginTransmission(0x27);\n  if (Wire.endTransmission() != 0)\n  {\n    Serial.println(\"LCD not found\");\n  }\n\n  sensor.begin();\n  screen.init();\n  screen.backlight();\n\n  // check the sensor\n  delay(2000);\n  if (isnan(sensor.readTemperature()))\n  {\n    Serial.println(\"DHT11 not found\");\n    screen.print(\"DHT11 not found\");\n    delay(2000);\n    screen.clear();\n  }\n\n  // start the sd card\n  if (!SD.begin(chipSelect))\n  {\n    Serial.println(\"SD card error\");\n    screen.print(\"SD card error\");\n    while (true)\n      ; // stop here\n  }\n\n  // write the titles only one time\n  if (!SD.exists(\"DHT11.csv\"))\n  {\n    File file = SD.open(\"DHT11.csv\", FILE_WRITE);\n    file.println(\"time_ms,temperature_C,humidity_pct,temp_class,hum_class,alert\");\n    file.close();\n  }\n  Serial.println(\"time_ms,temperature_C,humidity_pct,temp_class,hum_class,alert\");\n}\n\n// give a name to the temprature\nString temperatureName()\n{\n  if (temperature <= veryColdLimit)\n    return \"VERY_COLD\";\n  if (temperature < coldLimit)\n    return \"COLD\";\n  if (temperature >= veryHotLimit)\n    return \"VERY_HOT\";\n  if (temperature >= hotLimit)\n    return \"HOT\";\n  return \"WARM\";\n}\n\n// same thing for humidty\nString humidityName()\n{\n  if (humidity <= veryLowLimit)\n    return \"VERY_LOW\";\n  if (humidity < lowLimit)\n    return \"LOW\";\n  if (humidity >= veryHighLimit)\n    return \"VERY_HIGH\";\n  if (humidity >= highLimit)\n    return \"HIGH\";\n  return \"MID\";\n}\n\n// save one line in the sd card\nvoid saveData(bool alert)\n{\n  unsigned long time = millis();\n\n  File file = SD.open(\"DHT11.csv\", FILE_WRITE);\n  if (!file)\n  {\n    Serial.println(\"cant write on the sd card\");\n  }\n  file.print(time);\n  file.print(\",\");\n  file.print(temperature, 1);\n  file.print(\",\");\n  file.print(humidity, 1);\n  file.print(\",\");\n  file.print(temperatureName());\n  file.print(\",\");\n  file.print(humidityName());\n  file.print(\",\");\n  file.println(alert);\n  file.close(); // this line indicates that the row we just wrote onto the sd card is saved, the CSV file is separated with commas so that explains the above...\n\n  // same thing on the serial monitor\n  Serial.print(time);\n  Serial.print(\",\");\n  Serial.print(temperature, 1);\n  Serial.print(\",\");\n  Serial.print(humidity, 1);\n  Serial.print(\",\");\n  Serial.print(temperatureName());\n  Serial.print(\",\");\n  Serial.print(humidityName());\n  Serial.print(\",\");\n  Serial.println(alert);\n}\n\n// show the values on the screen\nvoid showData()\n{\n  screen.setCursor(0, 0);\n  screen.print(\"Temp: \");\n  screen.print(temperature, 1);\n  screen.print((char)223); // the degree symbol\n  screen.print(\"C    \");\n\n  screen.setCursor(0, 1);\n  screen.print(\"Humidity: \");\n  screen.print(humidity, 1);\n  screen.print(\"%  \");\n}\n\n// turn all the leds on or off\nvoid allLeds(int state)\n{\n  digitalWrite(coldLed, state);\n  digitalWrite(warmLed, state);\n  digitalWrite(hotLed, state);\n  digitalWrite(lowLed, state);\n  digitalWrite(middleLed, state);\n  digitalWrite(highLed, state);\n}\n\nvoid loop()\n{\n  temperature = sensor.readTemperature();\n  humidity = sensor.readHumidity();\n\n  // check if the sensor is working\n  if (isnan(temperature) || isnan(humidity))\n  {\n    allLeds(LOW);\n    digitalWrite(buzzer, LOW);\n    Serial.println(\"DHT read failed\");\n    screen.setCursor(0, 0);\n    screen.print(\"DHT read failed \");\n    delay(2000);\n    return;\n  }\n\n  String temperatureText = temperatureName();\n  String humidityText = humidityName();\n\n  bool alert = temperatureText == \"VERY_COLD\" || temperatureText == \"VERY_HOT\" ||\n               humidityText == \"VERY_LOW\" || humidityText == \"VERY_HIGH\";\n\n  saveData(alert);\n  showData();\n\n  if (alert == true)\n  {\n    // flash 4 times (2 secondes), the farmula is 2000ms/(how many flashes and buzzes you want in 2 seconds)\n    for (int i = 0; i < 4; i++)\n    {\n      allLeds(HIGH);\n      digitalWrite(buzzer, HIGH); // buzzer on if alert\n      delay(250);\n      allLeds(LOW);\n      digitalWrite(buzzer, LOW); // buzzer off\n      delay(250);\n    }\n  }\n  else\n  {\n    // temperature\n    if (temperatureText == \"COLD\")\n    {\n      digitalWrite(coldLed, HIGH);\n      digitalWrite(warmLed, LOW);\n      digitalWrite(hotLed, LOW);\n    }\n    else if (temperatureText == \"WARM\")\n    {\n      digitalWrite(coldLed, LOW);\n      digitalWrite(warmLed, HIGH);\n      digitalWrite(hotLed, LOW);\n    }\n    else if (temperatureText == \"HOT\")\n    {\n      digitalWrite(coldLed, LOW);\n      digitalWrite(warmLed, LOW);\n      digitalWrite(hotLed, HIGH);\n    }\n\n    // humidity\n    if (humidityText == \"LOW\")\n    {\n      digitalWrite(lowLed, HIGH);\n      digitalWrite(middleLed, LOW);\n      digitalWrite(highLed, LOW);\n    }\n    else if (humidityText == \"MID\")\n    {\n      digitalWrite(lowLed, HIGH);\n      digitalWrite(middleLed, HIGH);\n      digitalWrite(highLed, LOW);\n    }\n    else if (humidityText == \"HIGH\")\n    {\n      digitalWrite(lowLed, HIGH);\n      digitalWrite(middleLed, HIGH);\n      digitalWrite(highLed, HIGH);\n    }\n    delay(2000);\n  }\n}"
+      },
+      "main": "sketch.ino"
+    }
+  }
+}
