@@ -191,3 +191,4 @@ We solved this by dropping the HW-131 and powering the board with a **power bank
 - Thanks to Amine for the 16 GB SD card, and to our supervisor for the guidance and the powerbank (and patience).
 - Supervised by **Said El Fiad**.
 - Built for the **Wameedh Project Exhibition**.
+- A special thanks to the **Wameedh Scientific Club** for this opportunity and for their time, dedication and supervision.
