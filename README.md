@@ -160,6 +160,10 @@ A sample run of about 10 minutes, with the sensor exposed to a heat source and t
   <img src="Images/5832418142200730932.jpg" alt="Final project, front view" width="250">
   <img src="Images/5832418142200730930.jpg" alt="Final project, side view" width="250">
   <img src="Images/5832418142200730931.jpg" alt="Final project, top view" width="250">
+  <br>
+  <img src="Images/IMG_3227.jpg" alt="Final project, photo 4" width="250">
+  <img src="Images/IMG_3228.jpg" alt="Final project, photo 5" width="250">
+  <img src="Images/IMG_3229.jpg" alt="Final project, photo 6" width="250">
 </p>
 
 (to be added later with a group picture, when we win ahhm ahhm, if you're a jury member reading this I can pay you)
