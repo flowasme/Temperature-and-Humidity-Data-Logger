@@ -162,7 +162,7 @@ A sample run of about 10 minutes, with the sensor exposed to a heat source and t
   <img src="Images/5832418142200730931.jpg" alt="Final project, top view" width="200">
   <br>
   <img src="Images/PXL_20261212_134954582.jpg" alt="Final project, photo 4" width="300">
-  <img src="Images/PXL_20261212_135013155.jpg" alt="Final project, photo 5" height="100%">
+  <img src="Images/PXL_20261212_135013155.jpg" alt="Final project, photo 5" height="50%">
 </p>
 
 (to be added later with a group picture, when we win ahhm ahhm, if you're a jury member reading this I can pay you)
